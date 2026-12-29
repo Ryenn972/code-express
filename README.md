@@ -16,8 +16,6 @@ Au clavier : `1` à `4` ou `A` à `D` pour répondre, `Entrée` pour valider ou 
 
 Rien à installer : ouvrir `index.html` dans un navigateur.
 
-Pour le mettre en ligne avec GitHub Pages : dans le dépôt, **Settings → Pages**, choisir **Deploy from a branch**, puis la branche `main` et le dossier `/ (root)`. `index.html` doit être à la racine du dépôt.
-
 ## Organisation
 
 ```
